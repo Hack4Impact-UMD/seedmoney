@@ -225,7 +225,7 @@ export default function AdminCampaignPage() {
               size="small"
               variant="outlined"
               component="a"
-              href="https://claude.ai/artifact/GCzbWAYPLWHwT33DZHfAkc"
+              href="https://seedmoney.org/leaderboard"
               target="_blank"
               rel="noopener noreferrer"
             >

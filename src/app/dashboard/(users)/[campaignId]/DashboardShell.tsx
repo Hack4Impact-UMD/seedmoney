@@ -354,7 +354,7 @@ export default function DashboardShell({ children }: { children: ReactNode }) {
               variant="outlined"
               className="!shrink-0"
               component="a"
-              href="https://claude.ai/artifact/GCzbWAYPLWHwT33DZHfAkc"
+              href="https://seedmoney.org/leaderboard"
               target="_blank"
               rel="noopener noreferrer"
             >

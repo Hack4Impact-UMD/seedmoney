@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [{
       source: "/leaderboard",
-      destination: "https://claude.ai/artifact/GCzbWAYPLWHwT33DZHfAkc",
+      destination: "https://seedmoney.org/leaderboard",
       permanent: false,
     }];
   },
